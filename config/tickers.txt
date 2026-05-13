@@ -1,0 +1,21 @@
+# ticker | sector | ir_url
+SBER | banks | https://www.sberbank.com/ru/investor-relations
+LKOH | energy | https://www.lukoil.ru/InvestorAndShareholderCenter
+GAZP | energy | https://www.gazprom.ru/investors/
+NVTK | energy | https://www.novatek.ru/ru/investors/
+GMKN | metals | https://www.nornickel.ru/investors/
+CHMF | metals | https://www.severstal.com/rus/ir/
+NLMK | metals | https://nlmk.com/ru/ir/
+MGNT | retail | https://ir.magnit.com/ru/
+FIVE | retail | https://ir.x5.ru/ru
+TCSG | banks | https://www.tinkoff.ru/about/news/
+ROSN | energy | https://www.rosneft.ru/investors/
+ALRS | metals | https://www.alrosa.ru/investors/
+MTSS | telecom | https://ir.mts.ru/
+RTKM | telecom | https://ir.rostelecom.ru/
+AFLT | transport | https://ir.aeroflot.ru/
+PIKK | realestate | https://ir.pik.ru/
+SMLT | realestate | https://investor.samolet.ru/
+OZON | ecommerce | https://ir.ozon.com/
+HHRU | ecommerce | https://investor.hh.ru/
+POSI | tech | https://investor.group-ib.com/
