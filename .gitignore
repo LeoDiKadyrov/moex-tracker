@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+moex.db
+*.db
+.env
+logs/
+debug_*.txt
+huynya.md
+nohup.out
